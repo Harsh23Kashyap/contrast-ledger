@@ -1,8 +1,8 @@
 {
   "website/math.mjs": "502ed6cac7eaace44ceee563eba6d9b04575c40c04554d17c5ae0659637fad77",
-  "website/study.json": "7c6c07ad467367f8cf087ca58f8486235899f709e3edde60aa5a1c9e88bd34cc",
-  "website/index.html": "460a306a28b9112b2fd1b4c78caaf494157aff3b6ad16a0dd97e1210e003d56b",
+  "website/study.json": "ff22279370e0ff22530387c8be3a57da55316d94d5164e570fd06a57ab769aa2",
+  "website/index.html": "bb8fc39aa3c8a66f80df713bcb60a245d4a245c823ce18f595b53a8ca7a3068c",
   "website/style.css": "e65762c6563b6050187b768b0c5c76ebec347abf2cd78c6f4775054a0b49b537",
-  "website/manifest.json": "31df9df6afc4cd68d1f11686b944b684a32f7b0a9f8b0a01b632860d260eedf3",
-  "website/app.js": "27878575ef15fe8ce97beb16a93b69f350323126cc38397bfd4c4ab019714a9b"
+  "website/manifest.json": "f52371d0ae41df7a0012bb8b54e55e46069758dfc2d841da7de952a51584cd92",
+  "website/app.js": "88f704ede5eccfc14ea9aaa05d9a104e4bfc3dee2a0d0edf47b207926336b80b"
 }

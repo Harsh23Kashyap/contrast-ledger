@@ -6,7 +6,7 @@ A covariance-aware two-coefficient contrast calculator and a fixed mathematical 
 
 For a sum of base and interaction coefficients, the usual unconditional variance includes both variances and twice their covariance. The pinned helper instead shifts an interaction interval by the base point estimate. This repository compares the two calculations across 52 prospectively authored covariance settings and 468 coefficient cases. It does not recalculate the paper's intervals: the fitted covariance and original sensor data are unavailable.
 
-Translated intervals are narrower in 38 settings, equal in 4 and wider in 10. Analytic coverage under a stated joint-normal error model ranges from 30.968% to 99.9988%. These are mathematical diagnostics, not empirical coverage, affected patient counts or evidence of clinical improvement. Full limitations and the source calculation are documented.
+For the helper’s independent-group likelihood, the translated interval is wider than the usual subgroup-slope interval; the default calculator case respects that design. `DESIGN_ALIGNMENT.md` explains this post-hoc structural comparison. In the separate generic covariance grid, translated intervals are narrower in 38 settings, equal in 4 and wider in 10. Those counts are not frequencies for the source model. Analytic coverage under a stated joint-normal error model ranges from 30.968% to 99.9988%. These are mathematical diagnostics, not empirical coverage, affected patient counts or evidence of clinical improvement. Full limitations and the source calculation are documented.
 
 ## Run and inspect
 

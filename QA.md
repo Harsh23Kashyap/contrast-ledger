@@ -7,3 +7,5 @@ Browser: illustrative C17, zero-base-variance C50 and covariance-cancellation C1
 Remaining manual gaps: spoken screen reader, exhaustive keyboard traversal, full timed animation completion, OS reduced-motion emulation, rendered contrast across every state, print,200%zoom and denied-storage branch. CSS/JS guards are not manual branch-test evidence. Source figure pixels, reporting-summary PDF and full workbook cells were not read; those are outside this contrast diagnostic. No complete generic skill-conformance claim. Publication/first performance evidence is saved separately.
 
 Publication naming: the initial local name collided with an existing unrelated causal-inference repository. No remote was attached or push made to it. Product renamed Contrast Ledger; the sealed prospective protocol retains its historical diagnostic title.
+
+A later post-hoc structural analysis constrains covariance for the source helper’s independent-group likelihood. Default changed to C06; no frozen scientific results changed. Generic grid frequencies are no longer presented as source-design frequencies. Final hosted controls and artifact proof refer to this corrected context.

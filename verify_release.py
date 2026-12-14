@@ -6,3 +6,5 @@ for name in ['first','fresh']:subprocess.run([sys.executable,'check.py','results
 subprocess.run([sys.executable,'check_site.py'],check=True,cwd=p)
 subprocess.run(['node','check_web_math.mjs'],check=True,cwd=p)
 print('Release/science/website math verified')
+
+subprocess.run([sys.executable,"check_design_alignment.py"],check=True,cwd=p)

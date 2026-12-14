@@ -1,0 +1,41 @@
+{
+  "scope": "Post-hoc structural subset of the unchanged generic grid; not actual fitted covariance",
+  "independent_group_identity": "Cov(base, interaction) = -Var(base)",
+  "noncontrol_count": 2,
+  "control_count": 2,
+  "selected": [
+    {
+      "id": "C06",
+      "control": false,
+      "base_variance": "1/400",
+      "interaction_variance": "1/100",
+      "sum_variance": "3/400",
+      "relation": "wider"
+    },
+    {
+      "id": "C31",
+      "control": false,
+      "base_variance": "9/400",
+      "interaction_variance": "9/100",
+      "sum_variance": "27/400",
+      "relation": "wider"
+    },
+    {
+      "id": "C50",
+      "control": true,
+      "base_variance": "0",
+      "interaction_variance": "1/100",
+      "sum_variance": "1/100",
+      "relation": "equal"
+    },
+    {
+      "id": "C51",
+      "control": true,
+      "base_variance": "0",
+      "interaction_variance": "9/100",
+      "sum_variance": "9/100",
+      "relation": "equal"
+    }
+  ],
+  "passed": true
+}
