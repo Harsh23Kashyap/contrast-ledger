@@ -1,4 +1,4 @@
-# Slope Check visual contract
+# Contrast Ledger visual contract
 
 A precise mathematical workbench, visually distinct from the caption and weighting desks: white#fafbff, ink#1f3048, muted#4c5c73, blue#315e9e, warm comparison#914328, rule#8491a6. Georgia heading and system sans body, 48/36px headings, body16, label14, spacing8-based. Opening states authored diagnostic scope and avoids presenting synthetic probabilities as empirical coverage.
 

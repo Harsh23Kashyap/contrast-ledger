@@ -1,4 +1,4 @@
-# Slope Check findings
+# Contrast Ledger findings
 
 The pinned released helper forms a non-majority subgroup slope by adding a base coefficient and an interaction coefficient. Its interval endpoints add the same base point estimate to the interaction interval. That yields the interaction-only halfwidth, rather than the usual unconditional halfwidth of the sum. The latter uses both coefficient variances and twice their covariance.
 

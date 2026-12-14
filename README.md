@@ -1,8 +1,8 @@
-# Slope Check
+# Contrast Ledger
 
 A covariance-aware two-coefficient contrast calculator and a fixed mathematical diagnostic motivated by the released analysis helper in Adler and colleagues' 2024 sensed-behavior reliability study.
 
-[Website](https://harsh23kashyap.github.io/slope-check/) · [Original paper](https://www.nature.com/articles/s44184-024-00057-y) · [Findings](FINDINGS.md)
+[Website](https://harsh23kashyap.github.io/contrast-ledger/) · [Original paper](https://www.nature.com/articles/s44184-024-00057-y) · [Findings](FINDINGS.md)
 
 For a sum of base and interaction coefficients, the usual unconditional variance includes both variances and twice their covariance. The pinned helper instead shifts an interaction interval by the base point estimate. This repository compares the two calculations across 52 prospectively authored covariance settings and 468 coefficient cases. It does not recalculate the paper's intervals: the fitted covariance and original sensor data are unavailable.
 

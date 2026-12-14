@@ -1,7 +1,9 @@
-# Slope Check verification
+# Contrast Ledger verification
 
 Science: 52 covariance settings, 468 authored coefficient cases, 936 intervals checked using independent rational quadratic forms and normal-density integration. Both zero-base-variance controls agree. First/fresh byte equality and seven seals passed. Web mathematics matches every frozen Python contrast and analytic coverage to the registered tolerance; four invalid-input fixtures rejected. No private cohort or clinical outcome verification claimed.
 
 Browser: illustrative C17, zero-base-variance C50 and covariance-cancellation C10 checked; both interval tables and analytic coverage read. Invalid correlation1.5 rejected while previous valid result remains. User example b0.35,d−0.1,SE0.2/0.15,rho0.25 computes variance0.0775; real downloaded JSON independently checked against the exact formula. Direct geometry step, trace/stop, note save/cancel/reload persistence, actual missing-data404 and successful retry observed. Phone390px has full-document width390px; desktop geometry and phone stacked workbench screenshots inspected. Chart-label size improved after phone review; final revision checked again before publication. Local browser log check recorded separately.
 
 Remaining manual gaps: spoken screen reader, exhaustive keyboard traversal, full timed animation completion, OS reduced-motion emulation, rendered contrast across every state, print,200%zoom and denied-storage branch. CSS/JS guards are not manual branch-test evidence. Source figure pixels, reporting-summary PDF and full workbook cells were not read; those are outside this contrast diagnostic. No complete generic skill-conformance claim. Publication/first performance evidence is saved separately.
+
+Publication naming: the initial local name collided with an existing unrelated causal-inference repository. No remote was attached or push made to it. Product renamed Contrast Ledger; the sealed prospective protocol retains its historical diagnostic title.
