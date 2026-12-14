@@ -1,0 +1,7 @@
+# Slope Check visual contract
+
+A precise mathematical workbench, visually distinct from the caption and weighting desks: white#fafbff, ink#1f3048, muted#4c5c73, blue#315e9e, warm comparison#914328, rule#8491a6. Georgia heading and system sans body, 48/36px headings, body16, label14, spacing8-based. Opening states authored diagnostic scope and avoids presenting synthetic probabilities as empirical coverage.
+
+Central interaction: covariance ellipse geometry (one-standard-deviation shape, not samples or a95% confidence region) beside the two interval calculations. Direct step/finite trace, no autoplay, stop hidden/offscreen/reduced-motion. Semantic text gives all numeric equivalents. Select all52 covariance settings and9 coefficient pairs; an illustrative default explicitly labeled. A separate user calculator accepts nonnegative finite standard errors, bounded correlation and finite coefficients; covariance constructed from those inputs. Invalid/degenerate values produce actionable errors.
+
+Counts and analytic-coverage range live in a study-results disclosure, with exact authored denominators and Gaussian assumption. Methods, source pin and limits separately disclosed. Personal notes/export keep scientific projections immutable. Controls≥44px,3px contrast focus, responsive stacked phone geometry and wrap-safe formulas. Verify actual exports, source math, key selections, errors/retry and phone/desktop. Record full screen reader/keyboard/OS-motion/print/zoom/performance gaps, don't turn code existence into manual-test claims.

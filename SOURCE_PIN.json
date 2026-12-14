@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/dadler6/reliability_depression_ml",
+  "revision": "92cb8cd8cfb5e3d19f973fb00b811aa0ca07a6ee",
+  "file": "code/reliability_analysis.py",
+  "sha256": "08098b1a54ef1b0661363f5f4d31d26a9e7f15a6b9bc4e6a82c899c5d82d8b95",
+  "function": "feature_lr_with_group",
+  "start_line": 1228,
+  "end_line": 1373,
+  "observed_rule": "Non-majority mean adds base point estimate to interaction coefficient; lower and upper endpoints add same base point estimate to interaction confidence endpoints. No base covariance term in this endpoint expression.",
+  "license": null,
+  "upstream_code_redistributed": false
+}

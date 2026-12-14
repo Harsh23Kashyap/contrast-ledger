@@ -1,0 +1,8 @@
+{
+  "settings_checked": 52,
+  "intervals_checked": 936,
+  "gaussian_integrals_checked": 52,
+  "zero_base_variance_controls": 2,
+  "method": "Rational2x2quadratic form; independent Simpson normal-density integration",
+  "passed": true
+}

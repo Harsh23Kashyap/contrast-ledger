@@ -1,0 +1,13 @@
+# Slope Check findings
+
+The pinned released helper forms a non-majority subgroup slope by adding a base coefficient and an interaction coefficient. Its interval endpoints add the same base point estimate to the interaction interval. That yields the interaction-only halfwidth, rather than the usual unconditional halfwidth of the sum. The latter uses both coefficient variances and twice their covariance.
+
+The prospective diagnostic contains 52 covariance settings and 468 authored coefficient cases, not patient data. In 38 settings the translated interval is narrower than the covariance-aware interval, in 10 it is wider, and in 4 they agree. Two agreeing settings are zero-base-variance controls; the other two have variance/covariance cancellation. Thus omission does not always imply undercoverage.
+
+Under the explicitly assumed joint-normal coefficient-error model, the translated interval's analytic coverage ranges from 30.968% to 99.9988%. The usual covariance-aware 1.96-standard-error interval has about 95.0004% coverage in that same mathematical model. These are analytic diagnostic probabilities, not empirical clinical coverage estimates. The translated/full halfwidth ratio ranges from 0.20328 to 2.23607. Zero-exclusion decisions differ in 84 of the 468 authored coefficient cases; these are not 84 observed patient outcomes or affected published estimates.
+
+An independent checker uses rational 2×2 quadratic forms and numerical integration of the normal density, checking all 52 covariance settings and all 936 reported intervals. Both zero-base-variance controls agree. An unchanged fresh run is byte-identical, and seven sealed inputs remain unchanged. Protocol93f474d and seal4a7ceec preceded the first computation; first1c12f97 preserved before freshc14361d.
+
+The original fitted coefficient covariance matrices and sensor data are unavailable. This study cannot recalculate the published subgroup intervals, determine which published conclusions would change, reproduce the original cohort AUC or establish clinical usefulness. It examines the pinned released helper's calculation, not an author-confirmed error or author intent. Selection and clustering assumptions of the original regressions remain separate issues; this diagnostic does not validate those choices.
+
+The application provides an independent covariance-aware two-coefficient contrast calculator, original-versus-full interval comparison, explicit covariance geometry, every frozen diagnostic setting and a local review export. Its inputs are mathematical estimates and covariance entries; it does not assess a person's mental health or direct patient care.
