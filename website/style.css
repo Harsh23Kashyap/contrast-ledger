@@ -341,7 +341,19 @@ footer {
   min-width: 460px;
 }
 .table-scroll table {
-  min-width: 460px;
+  min-width: 0;
+  table-layout: fixed;
+}
+.table-scroll th:first-child {
+  width: 40%;
+}
+.table-scroll th,
+.table-scroll td {
+  overflow-wrap: anywhere;
+}
+#calculate,
+#reset {
+  margin: 0 12px 12px 0;
 }
 #numbers p {
   overflow-wrap: anywhere;
