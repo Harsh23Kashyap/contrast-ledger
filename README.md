@@ -26,6 +26,6 @@ The workbench offers all frozen settings, a separate user calculator, explicit c
 
 ## Sources
 
-Adler, Stamatis, Meyerhoff, Mohr, Wang, Aranovich, Sen and Choudhury, *Measuring algorithmic bias to analyze the reliability of AI tools that predict depression risk using smartphone sensed-behavioral data*, npj Mental Health Research 3:17 (2024), DOI10.1038/s44184-024-00057-y.
+Adler, Stamatis, Meyerhoff, Mohr, Wang, Aranovich, Sen and Choudhury, *Measuring algorithmic bias to analyze the reliability of AI tools that predict depression risk using smartphone sensed-behavioral data*, npj Mental Health Research 3:17 (2024), DOI 10.1038/s44184-024-00057-y.
 
 [Released helper snapshot](https://github.com/dadler6/reliability_depression_ml/tree/92cb8cd8cfb5e3d19f973fb00b811aa0ca07a6ee). No upstream code, private study data or source-paper assets are redistributed here. `SOURCE_PIN.json` identifies the fully read helper and its file hash. Source code has no declared license; this repository supplies an independent mathematical implementation. This is not an author-confirmed defect or an endorsement/collaboration claim. See `PAPER_READ_LEDGER.md` and `QA.md` for reading/test coverage and explicit gaps.
