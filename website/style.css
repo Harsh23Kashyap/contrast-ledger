@@ -368,3 +368,15 @@ footer {
 .workbench > div {
   min-width: 0;
 }
+
+@media (max-width: 480px) {
+  h1, h2, h3 { overflow-wrap: anywhere; }
+  main > section, label { min-width: 0; }
+}
+
+@media (max-width: 480px) {
+  .controls { grid-template-columns: minmax(0, 1fr); }
+  .controls label:has(> select) { min-width: 0; overflow: clip; }
+  .controls select { width: 100%; min-width: 0; min-height: max(44px, 1.65em); }
+  .controls select:focus-visible { outline-offset: -3px; }
+}
